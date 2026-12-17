@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://void1-1.github.io/sitemap.xml
+Sitemap: https://void1-1.github.io/youpdated/sitemap.xml
